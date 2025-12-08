@@ -63,18 +63,31 @@ Principais casos de uso:
 
 ## 🔗 5. Principais Endpoints da API
 
-### Pacientes
-| Método | Rota | Descrição |
-|--------|------|------------|
-| POST   | /api/pacientes        | Cadastrar paciente |
-| GET    | /api/pacientes/:id    | Consultar paciente |
-| PUT    | /api/pacientes/:id    | Atualizar cadastro |
-| DELETE | /api/pacientes/:id    | Excluir paciente |
+POST – /signup
+→ Cadastra novo usuário
 
-### Consultas
-| Método | Rota | Descrição |
-|--------|------|------------|
-| GET    | /api/consultas        | Listar consultas |
+POST – /login
+→ Loga no sistema
+
+GET – /patients
+→ Busca os pacientes
+
+POST – /patients
+→ Cadastra novo paciente
+
+GET – /doctors
+→ Busca os médicos
+
+POST – /doctors
+→ Cadastra médico
+
+GET – /appointments
+→ Lista consultas agendadas
+
+POST – /appointments
+→ Cria nova consulta
+
+PRINTS RODANDO A API E TESTANDO ROTAS NA PASTA "prints trabalho"
 
 > Outros endpoints referentes a médicos, usuários e prontuários seguem a mesma estrutura RESTful.
 
@@ -99,7 +112,7 @@ db/
 
 ## ▶️ 7. Como Executar o Projeto
 
-### 1️⃣ Instalar dependências
+### 1️⃣ Instalar dependências e rode o servidor
 ```bash
 bundle install
 

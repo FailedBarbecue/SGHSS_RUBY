@@ -46,6 +46,6 @@ class PatientsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def patient_params
-      params.expect(patient: [ :name, :email, :birthdate ])
+      params.expect(patient: [ :name, :email, :birthdate, :phone_number, :cpf ])
     end
 end

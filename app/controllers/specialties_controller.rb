@@ -1,4 +1,5 @@
 class SpecialtiesController < ApplicationController
+  before_action :authorize
   before_action :set_specialty, only: %i[ show update destroy ]
 
   # GET /specialties
